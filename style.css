@@ -227,6 +227,10 @@ nav {
         grid-template-columns: 1fr;
     }
 
+    .contact-links {
+        grid-template-columns: 1fr;
+    }
+
 }
 
 /* Smaller mobile screens */
@@ -383,4 +387,18 @@ nav {
 .contact-links a span:last-child {
     color: #cbd5e1;
     font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background-color: #111c32;
+    padding: 25px 8%;
+    text-align: center;
+    border-top: 1px solid #334155;
+}
+
+footer p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.8;
 }
